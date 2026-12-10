@@ -1,0 +1,10 @@
+Python II Final Project - Purpose Statement
+
+The purpose of this program is to provide a simple way to store and analyze data from a leak tester in a manufacturing environment. 
+This program will allow users to manually enter a part's serial number, measured leak rate, and a pass/fail result.
+
+Test results and records will be stored in an SQL database using SQLite and can be retrieved and viewed.
+The program will also calculate basic production statistics and generate a graph displaying the number of passed and failed tests.
+
+This project will allow me to explore Python as an alternative method for developing data collections systems and perform data analysis
+for potential projects at my job. 
